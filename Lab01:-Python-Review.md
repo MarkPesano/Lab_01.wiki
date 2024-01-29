@@ -14,9 +14,23 @@ artist = "Imagine Dragons"
 print (f"{song} is sung by \n\t {artist}")
 ```
 ## Markdown
-
+In this part of the lab, we needed to practice using the cell of text. We were supposed to write out some text in bold, italics, and both,
+make a bullet list, and write out some (3 or more) kinematic equations from Gen Phys I using LaTeX. 
 ## Formatted Printing
+This portion of the lab practiced printing statements that gave a better background to the variable we are returning. We were re-introduced to the functionality of printing a variable to a certain number of significant digits. The special ability of the formatted printing is the fact that you can express what the variable you are returning, while adding limitations to that variable. In this line of code, we printed out the value of a math problem that should return a repeating decimal: 
+```
+print(f"my ratio = {myratio}")
 
+output
+my ratio = 3.3333333333333335
+```
+We can adjust the formatted printing to only return to 2 significant numbers after the decimal by using ":.2f"
+```
+print(f"my ratio = {myratio:.2f}")
+
+output
+my ratio = 3.33
+```
 ## Loops
 
 ## Conditionals 
