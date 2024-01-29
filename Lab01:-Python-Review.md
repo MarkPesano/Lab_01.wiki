@@ -7,12 +7,12 @@ Specifically the goal of this lab was to review python syntax, markdown, formatt
 
 ## Python Syntax
 In this part of the lab, we needed to fix up the lines of code written inside the cells. For example, one line of code was using Formatted Printing but the code was written without the 'f'. I went into the cells and fixed it to present : 
-'''
+```
 song = "Believer"
 artist = "Imagine Dragons"
 
 print (f"{song} is sung by \n\t {artist}")
-'''
+```
 ## Markdown
 
 ## Formatted Printing
